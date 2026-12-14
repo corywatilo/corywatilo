@@ -5,15 +5,15 @@ I design interfaces and user experiences for web software. Usually for startups.
 
 ![Image](https://github.com/user-attachments/assets/aed13596-5fe5-479e-8ebe-57bf65b43683)
 
-## Currently...
-
-I'm Lead Designer at [PostHog](https://posthog.com "Link: https://posthog.com"), but you could also just call me the PostHog.com webmaster. I do a little bit of everything – design, product thinking, copywriting, front end development, art directing, and building random weird memorable and fun things like [this](https://posthog.com/sales), [this](https://posthog.com/privacy), [this](https://posthog.com/dpa), [this](https://twitter.com/theo/status/1837227727189069999), and [this](https://posthog.com/careers).
-
-When I have time, I'm also building [RV Envy](https://rvenvy.com) and [Posthaven](https://posthaven.com). I also continue to maintain my first side project I started with my first co-founder back in 2010 called [FolioHD](https://foliohd.com).
-
-My milf and I lived in an RV and traveled fulltime from 2018-2021 until we decided to settle down in Tampa, Florida.
-
 ## Previously...
+
+I was the Brand & Design Lead at [PostHog](https://posthog.com "Link: https://posthog.com"), though I preferred the title, "PostHog.com webmaster". I did a little bit of everything – design, product thinking, copywriting, front end development, art directing, and building random weird memorable and fun things like [this](https://posthog.com/sales), [this](https://posthog.com/privacy), [this](https://posthog.com/dpa), [this](https://twitter.com/theo/status/1837227727189069999), and [this](https://posthog.com/careers).
+
+When I have time, I'm also building [RV Envy](https://rvenvy.com), [ROOFTOP](https://rooftoprv.com), and [Posthaven](https://posthaven.com). I also continue to maintain my first side project I started with my first co-founder back in 2010 called [FolioHD](https://foliohd.com).
+
+My ~~wife~~ milf and I lived in an RV and traveled fulltime from 2018-2021 until we decided to settle down in Tampa, Florida.
+
+## Before that...
 
 - Co-founder at [Brightback](https://brightback.com "Link: https://brightback.com") (acquired by Chargebee in 2020)
 - First designer at [Heap](https://heap.io) (acquired by Contentsquare in 2023)
